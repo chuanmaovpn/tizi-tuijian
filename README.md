@@ -1,6 +1,6 @@
 # 梯子推荐怎么看？稳定好用的梯子，自己这样测
 
-> 这份说明由 [船锚VPN](https://getchuanmao.com) 团队维护。我们自己做梯子，所以这里不排名次、不评价别家，只讲怎么自己判断一个梯子好不好用。
+> 这份说明由 [船锚VPN](https://getchuanmao.com/?from=github-zh-tizi-tuijian) 团队维护。我们自己做梯子，所以这里不排名次、不评价别家，只讲怎么自己判断一个梯子好不好用。
 
 搜「梯子推荐」「梯子排行榜」，会看到很多榜单。不少榜单带返利：有人点榜上的链接下单，作者就有提成。看看无妨，真要判断还得自己试。
 
@@ -43,12 +43,12 @@
 - 智能分流默认开着，国内 App 直接连接。
 - 新用户免费试用 7 天，不用绑卡，到期不会自动续费；之后每天仍有 200 MB 免费流量。
 
-测船锚，也用上面这几步。下载：<https://getchuanmao.com/#download>
+测船锚，也用上面这几步。下载：[getchuanmao.com](https://getchuanmao.com/?from=github-zh-tizi-tuijian#download)
 
 ## 延伸阅读
 
-- [好用的 VPN 怎么选？看这 7 点](https://getchuanmao.com/guide-choose-vpn.html)
-- [梯子老是被封、不稳定怎么办？](https://getchuanmao.com/guide-tizi-unstable.html)
-- [机场和 VPN 有什么区别？哪个好用](https://getchuanmao.com/guide-jichang.html)
-- [机场推荐、机场排行榜怎么看？](https://getchuanmao.com/guide-jichang-tuijian.html)
-- [全部使用指南](https://getchuanmao.com/guide.html)
+- [好用的 VPN 怎么选？看这 7 点](https://getchuanmao.com/guide-choose-vpn.html?from=github-zh-tizi-tuijian)
+- [梯子老是被封、不稳定怎么办？](https://getchuanmao.com/guide-tizi-unstable.html?from=github-zh-tizi-tuijian)
+- [机场和 VPN 有什么区别？哪个好用](https://getchuanmao.com/guide-jichang.html?from=github-zh-tizi-tuijian)
+- [机场推荐、机场排行榜怎么看？](https://getchuanmao.com/guide-jichang-tuijian.html?from=github-zh-tizi-tuijian)
+- [全部使用指南](https://getchuanmao.com/guide.html?from=github-zh-tizi-tuijian)
