@@ -41,7 +41,7 @@
 - iPhone 用苹果官方的 TestFlight 安装，中国区 Apple ID 也能装。
 - 每条线路有多种连接方式，一种受阻自动切换；一条线路异常，另一条接替。
 - 智能分流默认开着，国内 App 直接连接。
-- 新用户免费试用 7 天，不用绑卡，到期不会自动续费；之后每天仍有 200 MB 免费流量。
+- 新用户免费试用 7 天，到期不会自动续费；之后每天仍有 200 MB 免费流量。
 
 测船锚，也用上面这几步。下载：[getchuanmao.com](https://getchuanmao.com/?from=github-zh-tizi-tuijian#download)
 
