@@ -47,6 +47,7 @@
 
 ## 延伸阅读
 
+- [梯子推荐怎么看？稳不稳，自己测这 5 步](https://getchuanmao.com/guide-tizi-tuijian.html?from=github-zh-tizi-tuijian)：多两张表，12 个 VPN App 各家官网写的平台和免费试用，其中 9 家写的退款期
 - [好用的 VPN 怎么选？看这 7 点](https://getchuanmao.com/guide-choose-vpn.html?from=github-zh-tizi-tuijian)
 - [梯子老是被封、不稳定怎么办？](https://getchuanmao.com/guide-tizi-unstable.html?from=github-zh-tizi-tuijian)
 - [机场和 VPN 有什么区别？哪个好用](https://getchuanmao.com/guide-jichang.html?from=github-zh-tizi-tuijian)
